@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VZON — prepare smarter for entrance, language and professional certification exams." />
+  <title>VZON — Exam Preparation Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="VZON home">
+        <img src="assets/vzon-logo.webp" alt="VZON logo" class="brand-mark">
+        <span class="brand-word">VZON<span class="brand-dot">.</span></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <a href="#" class="nav-link active" data-page="home"><span class="nav-icon">⌂</span> Overview</a>
+        <a href="#" class="nav-link" data-page="courses"><span class="nav-icon">▤</span> Explore classes</a>
+        <a href="#" class="nav-link" data-page="practice"><span class="nav-icon">✎</span> Practice tests</a>
+        <a href="#" class="nav-link" data-page="progress"><span class="nav-icon">▥</span> My progress</a>
+      </nav>
+      <div class="side-label side-label-spaced">YOUR PREPARATION</div>
+      <div class="side-course-list">
+        <button class="side-course" data-course="ioe"><span class="course-mini mini-purple">IO</span> IOE Entrance</button>
+        <button class="side-course" data-course="cee"><span class="course-mini mini-teal">CE</span> CEE Medical</button>
+        <button class="side-course" data-course="ielts"><span class="course-mini mini-orange">IE</span> IELTS</button>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-orb">✦</div>
+          <strong>Keep your streak alive</strong>
+          <p>A little practice every day adds up.</p>
+          <button class="text-button" data-page="practice">Start a practice test <span>→</span></button>
+        </div>
+        <button class="profile-mini" id="sidebar-profile">
+          <span class="avatar" id="sidebar-avatar">G</span>
+          <span class="profile-mini-text"><strong id="sidebar-name">Guest learner</strong><small>Learning account</small></span>
+          <span class="more-dots">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>VZON</span><i>/</i><strong id="breadcrumb-current">Overview</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" id="theme-toggle" title="Toggle appearance" aria-label="Toggle appearance">◐</button>
+          <button class="top-login" id="top-login">Log in</button>
+          <button class="user-chip" id="user-chip"><span class="avatar avatar-small" id="top-avatar">G</span><span id="top-user-name">Guest</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+
+      <section class="page active-page" id="page-home">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR LEARNING SPACE</div>
+            <h1>Prepare with purpose.<br><span class="gradient-text">Perform with confidence.</span></h1>
+            <p class="hero-subtitle">One place for your exam goals, daily practice and progress.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-page="courses">Explore classes <span>↗</span></button>
+              <button class="btn btn-quiet" data-page="practice">Take a quick test <span>→</span></button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-glow"></div>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="hero-cube"><div class="cube-check">✓</div><span>VZON</span><small>LEARN • PRACTISE • GROW</small></div>
+            <div class="float-card float-card-top"><span class="float-icon">✦</span><span><b>Stay consistent</b><small>Small steps. Big results.</small></span></div>
+            <div class="float-card float-card-bottom"><span class="score-ring">92</span><span><b>Practice smarter</b><small>Track your improvement</small></span></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">CHOOSE YOUR GOAL</div><h2>Find your preparation path</h2></div>
+          <button class="link-button" data-page="courses">View all classes <span>→</span></button>
+        </div>
+        <div class="course-grid" id="featured-courses"></div>
+
+        <div class="lower-grid">
+          <div class="panel continue-panel">
+            <div class="panel-heading"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h3>Build your study rhythm</h3></div><span class="panel-icon">↗</span></div>
+            <p>Choose a subject, practise questions and see how your confidence grows.</p>
+            <div class="rhythm-row"><div class="rhythm-icon">◎</div><div><b>Daily practice</b><small>Short sessions make a difference.</small></div><button class="round-arrow" data-page="practice">→</button></div>
+          </div>
+          <div class="panel coming-panel">
+            <div class="coming-top"><span class="status-pill">COMING SOON</span><span class="coming-spark">✧</span></div>
+            <div class="eyebrow">MORE WAYS TO GROW</div><h3>New learning paths<br>are on the way.</h3>
+            <p>NEB, +2 and Machine Learning preparation are planned for upcoming releases.</p>
+            <div class="coming-tags"><span>NEB / +2</span><span>Machine Learning</span><span>Cybersecurity</span></div>
+          </div>
+        </div>
+        <footer class="footer"><span>© 2026 VZON Learning.</span><span>Learn at your pace. Grow at your speed.</span></footer>
+      </section>
+
+      <section class="page" id="page-courses">
+        <div class="page-intro"><div class="eyebrow">COURSE LIBRARY</div><h1>Explore <span class="gradient-text">classes.</span></h1><p>Choose an exam path and start learning at your own pace.</p></div>
+        <div class="filter-row" id="course-filters">
+          <button class="filter-chip selected" data-filter="all">All classes</button><button class="filter-chip" data-filter="available">Available now</button><button class="filter-chip" data-filter="soon">Coming soon</button>
+        </div>
+        <div class="course-grid course-grid-all" id="all-courses"></div>
+      </section>
+
+      <section class="page" id="page-practice">
+        <div class="page-intro"><div class="eyebrow">TEST YOURSELF</div><h1>Practice <span class="gradient-text">arena.</span></h1><p>Try a short quiz, check your answers and learn from every attempt.</p></div>
+        <div class="practice-layout">
+          <div class="panel practice-main">
+            <div class="practice-badge">✎ &nbsp; QUICK PRACTICE</div>
+            <h2>Ready for a challenge?</h2><p>Start with a short sample test. Questions are designed for practice and revision.</p>
+            <div class="quiz-meta"><span>◷ 5–8 minutes</span><span>◎ 5 questions</span><span>✦ Instant result</span></div>
+            <button class="btn btn-primary" id="start-quiz">Start sample test <span>→</span></button>
+          </div>
+          <div class="panel practice-side"><div class="eyebrow">TEST CATEGORIES</div><div class="test-category"><span class="test-icon purple-icon">π</span><span><b>IOE sample quiz</b><small>Physics & mathematics</small></span><span class="category-arrow">→</span></div><div class="test-category"><span class="test-icon teal-icon">＋</span><span><b>CEE sample quiz</b><small>Science fundamentals</small></span><span class="category-arrow">→</span></div><div class="test-category"><span class="test-icon orange-icon">A</span><span><b>IELTS practice</b><small>English skills</small></span><span class="category-arrow">→</span></div><p class="muted-note">More subject-wise tests will be added.</p></div>
+        </div>
+        <div class="section-heading compact-heading"><div><div class="eyebrow">YOUR ACTIVITY</div><h2>Recent attempts</h2></div></div>
+        <div class="panel attempts-panel" id="recent-attempts"><div class="empty-state"><span>▤</span><b>No attempts yet</b><small>Your completed practice tests will appear here.</small></div></div>
+      </section>
+
+      <section class="page" id="page-progress">
+        <div class="page-intro"><div class="eyebrow">YOUR JOURNEY</div><h1>Progress <span class="gradient-text">overview.</span></h1><p>Keep an eye on your practice activity and learning goals.</p></div>
+        <div class="stats-grid"><div class="stat-card"><span class="stat-icon purple-icon">✎</span><small>Tests completed</small><strong id="stat-tests">0</strong><em>Keep practising</em></div><div class="stat-card"><span class="stat-icon teal-icon">◎</span><small>Average score</small><strong id="stat-score">—</strong><em>Based on your attempts</em></div><div class="stat-card"><span class="stat-icon orange-icon">⚡</span><small>Best score</small><strong id="stat-best">—</strong><em>Your personal best</em></div></div>
+        <div class="panel progress-panel"><div class="panel-heading"><div><div class="eyebrow">RECENT PERFORMANCE</div><h3>Your practice history</h3></div></div><div id="progress-history" class="history-list"><div class="empty-state"><span>▥</span><b>Your progress starts here</b><small>Complete a sample test to see your results.</small></div></div></div>
+      </section>
+
+      <section class="page" id="page-auth">
+        <div class="auth-wrap">
+          <div class="auth-art"><div class="auth-art-glow"></div><div class="auth-brand"><span class="check-mark">✓</span> VZON</div><div class="auth-art-copy"><div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div><h2>Make every<br>study session<br><span>count.</span></h2><p>Set a goal. Show up. Get closer every day.</p></div><div class="auth-art-foot">LEARN • PRACTISE • GROW</div></div>
+          <div class="auth-form-side"><div class="auth-form" id="auth-form-box"><div class="eyebrow">WELCOME TO VZON</div><h2 id="auth-title">Welcome back.</h2><p id="auth-subtitle">Log in to continue your preparation.</p>
+            <div class="auth-tabs"><button class="auth-tab selected" data-auth="login">Log in</button><button class="auth-tab" data-auth="register">Create account</button></div>
+            <form id="auth-form">
+              <div class="form-field" id="name-field" hidden><label for="auth-name">Full name</label><input id="auth-name" type="text" placeholder="Your full name" autocomplete="name"></div>
+              <div class="form-field"><label for="auth-email">Email address</label><input id="auth-email" type="email" placeholder="you@example.com" required autocomplete="email"></div>
+              <div class="form-field"><div class="label-row"><label for="auth-password">Password</label><span class="tiny-hint">At least 6 characters</span></div><input id="auth-password" type="password" placeholder="Enter your password" required autocomplete="current-password"></div>
+              <div class="form-field" id="confirm-field" hidden><label for="auth-confirm">Confirm password</label><input id="auth-confirm" type="password" placeholder="Re-enter your password"></div>
+              <div class="form-error" id="auth-error" role="alert"></div>
+              <button class="btn btn-primary auth-submit" id="auth-submit" type="submit">Log in <span>→</span></button>
+            </form>
+            <div class="auth-disclaimer">Demo project · Account details stay in this browser.</div>
+          </div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-quiz">
+        <div class="quiz-shell">
+          <div class="quiz-top"><button class="back-link" id="exit-quiz">← Exit test</button><span class="quiz-label">VZON SAMPLE TEST</span><span class="quiz-counter" id="quiz-counter">01 / 05</span></div>
+          <div class="quiz-progress"><span id="quiz-progress-bar"></span></div>
+          <div class="quiz-content"><div class="eyebrow" id="quiz-topic">IOE • PHYSICS</div><h1 id="quiz-question">Question goes here</h1><div class="options-list" id="quiz-options"></div><div class="quiz-bottom"><span class="muted-note">Select one answer to continue.</span><button class="btn btn-primary" id="next-question" disabled>Next question <span>→</span></button></div></div>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
